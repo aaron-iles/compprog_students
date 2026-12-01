@@ -67,10 +67,12 @@ def reverse_string(string: str) -> str:
 ```python3
 assert sum_with_for([1, 2, 3]) == 6
 assert count_down_while(5) == [5, 4, 3, 2, 1, 0]
-assert print_grid(2, 3) == ***\n*** # This one won't really work.
 assert find_first_even([1, 3, 4]) == 4
 assert find_first_even([1, 3, 5]) == -1
 assert reverse_string("hello") == "olleh"
+
+# This will have to be tested visually.
+assert print_grid(2, 3) == "***\n***"
 ```
 
 ## Submission Checklist
