@@ -65,12 +65,12 @@ def reverse_string(string: str) -> str:
 
 ## Examples & Test Cases
 ```python3
-sum_with_for([1, 2, 3]) == 6
-count_down_while(5) == [5, 4, 3, 2, 1, 0]
-print_grid(2, 3) == ***\n***
-find_first_even([1, 3, 4]) == 4
-find_first_even([1, 3, 5]) == -1
-reverse_string("hello") == "olleh"
+assert sum_with_for([1, 2, 3]) == 6
+assert count_down_while(5) == [5, 4, 3, 2, 1, 0]
+assert print_grid(2, 3) == ***\n*** # This one won't really work.
+assert find_first_even([1, 3, 4]) == 4
+assert find_first_even([1, 3, 5]) == -1
+assert reverse_string("hello") == "olleh"
 ```
 
 ## Submission Checklist
