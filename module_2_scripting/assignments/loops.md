@@ -39,8 +39,9 @@ def print_grid(rows: int, cols: int) -> None:
     Print a grid of '*' with the given rows and columns using nested loops.
 
     >>> print_grid(3, 2)
-    ***
-    ***
+    **
+    **
+    **
     """
     pass
 
